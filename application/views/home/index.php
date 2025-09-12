@@ -166,7 +166,7 @@
 		</ol>
 		<div class="carousel-inner">
 			<div class="item active">
-				<img src="<?= site_url('upload/image/banner/banner-home-01.png') ?>" alt="PPID Dinkes DKI">
+				<img src="<?= site_url('upload/image/banner/Banner Web Dinkes-01.jpg') ?>" alt="PPID Dinkes DKI">
 			</div>
 			<!-- <div class="item">
 				<img src="
