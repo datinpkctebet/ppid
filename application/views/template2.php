@@ -316,7 +316,7 @@
 							<div class="col-md-3">
 								<h4 class="page-header">Informasi</h4>
 								<div class="timeline-body">
-									<iframe width="310" height="180" src="//www.youtube.com/embed/c10Yqe5ab8Y" frameborder="0" allowfullscreen></iframe>
+									<iframe width="310" height="180" src="https://www.youtube.com/embed/-KT9O4uGpqQ?si=vGMyqg97ZP-LJO_X" frameborder="0" allowfullscreen></iframe>
 								</div>
 							</div>
 
